@@ -40,7 +40,6 @@ li { margin:0.3em 0; }
 <li><strong>We don't ask for your real name, email, phone number or school.</strong> On first launch the app automatically creates a guest account for you and gives you a random nickname (e.g. Inventor#4821). You can change the name if you like.</li>
 <li><strong>Linking your account is optional.</strong> If you link it, your circuits are backed up to the cloud and open on another device where you sign in with the same account. If you don't, your circuits stay only on your device.</li>
 <li><strong>No ads, no usage statistics (analytics), no location, no personal tracking.</strong> We don't sell your data or use it for advertising.</li>
-  <li><strong>If something goes wrong in the app, an anonymous error report is sent to Unity</strong> (0.67.1 and later). It contains no circuits, name or location — only what the error was and on which device.</li>
 <li>The account and cloud service is provided on our behalf by <strong>Unity</strong> (Unity Authentication and Unity Cloud Save).</li>
 <li>You can delete your account and everything in the cloud with a single tap inside the app (Account → Delete my account).</li>
 </ul>
@@ -136,6 +135,8 @@ li { margin:0.3em 0; }
 <h2>6. When you share a circuit</h2>
 <p>With My circuits → Share you can copy a circuit to the clipboard or save it as a file (.devrelab). Only you start this; you choose who to send it to and how (WhatsApp, email, USB stick...). The privacy rules of the app you send it with apply.</p>
 <p>A shared file contains the circuit's name, content, Arduino code and times. It does not contain your nickname, player ID, email or device information.</p>
+<p><strong>Sharing as a message.</strong> "Send as a message" or "Copy to clipboard" turns your circuit into a short code under a readable message. The message shows the name you typed in your profile (or "A friend" if you didn't) and the circuit's name; the code contains the same information as the file above. You choose who to send it to; DevreLab never sends it to any server.</p>
+<p><strong>Clipboard.</strong> When DevreLab opens or comes to the front, it checks whether the clipboard holds a DevreLab code and, if so, asks whether to add it. The clipboard is read only on your device; its content is never sent anywhere or stored (only the code's 8-character ID is kept on the device so the same code isn't offered twice). Android 12 and later show this read with a short notice on screen.</p>
 <h2>7. Children and teenagers</h2>
 <p>Most people using DevreLab are students under 18. That's why:</p>
 <ul>
