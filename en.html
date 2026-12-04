@@ -25,7 +25,7 @@ li { margin:0.3em 0; }
 <main>
 <p lang="tr"><a href="./">Türkçe</a> · <a href="#delete-account" lang="en">Delete my account</a></p>
 <h1>DevreLab Privacy Policy</h1>
-<p><em>Last updated: 21 October 2026 · Version 5</em></p>
+<p><em>Last updated: 4 December 2026 · Version 7</em></p>
 <p><em>This is an English translation. If the two versions differ, the Turkish version prevails.</em></p>
 <h2>1. Who we are and what this policy covers</h2>
 <p>DevreLab is a circuit simulator made for trying out electronic circuits and Arduino safely on a computer or a phone.</p>
@@ -34,17 +34,18 @@ li { margin:0.3em 0; }
 <li><strong>Contact:</strong> <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a></li>
 <li><strong>Scope:</strong> the Windows, Android (and later iOS) versions of the DevreLab app.</li>
 </ul>
-<p>This policy explains in plain language which information is kept where, who can see it, how long it is kept and how you can delete it.</p>
+<p>This policy explains in plain words what information is kept where, who can see it, how long it is kept and how you can delete it.</p>
 <h2>2. In short</h2>
 <ul>
-<li><strong>We don't ask for your real name, email, phone number or school.</strong> On first launch the app automatically creates a guest account for you and gives you a random nickname (e.g. Inventor#4821). You can change the name if you like.</li>
-<li><strong>Linking your account is optional.</strong> If you link it, your circuits are backed up to the cloud and open on another device where you sign in with the same account. If you don't, your circuits stay only on your device.</li>
-<li><strong>No ads, no usage statistics (analytics), no location, no personal tracking.</strong> We don't sell your data or use it for advertising.</li>
-<li>The account and cloud service is provided on our behalf by <strong>Unity</strong> (Unity Authentication and Unity Cloud Save).</li>
-<li>You can delete your account and everything in the cloud with a single tap inside the app (Account → Delete my account).</li>
+<li><strong>We do not ask for your real name, email, phone number or school.</strong> On first launch the app creates a guest account for you and gives you a random nickname (e.g. Inventor#4821). You can change the name.</li>
+<li><strong>Linking your account is optional.</strong> If you link it (a Unity account, or Google Play Games on Android), your circuits, progress and settings are backed up to the cloud and open on any other device where you sign in with the same account. If you do not, your circuits stay only on your device.</li>
+<li><strong>No ads, no usage statistics (analytics), no location, no personal tracking.</strong> We do not sell your data or use it for advertising.</li>
+<li><strong>If something goes wrong in the app, an anonymous error report is sent to Unity</strong> (0.67.1 and later). It contains no circuit, name or location; only what the error was and on which kind of device.</li>
+<li><strong>Unity</strong> provides the account and cloud services on our behalf (Unity Authentication, Unity Cloud Save and Unity Friends). The Friends feature has no chat; only circuits go between friends.</li>
+<li>You can delete your account and everything in the cloud with one tap inside the app (Settings → Delete my account).</li>
 </ul>
 <h2>3. What information, where, and for how long?</h2>
-<p><strong>Kept on your device</strong> (we can't see it):</p>
+<p><strong>Kept on your device</strong> (we cannot see it):</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -55,28 +56,28 @@ li { margin:0.3em 0; }
 </thead>
 <tbody>
 <tr>
-<td>The circuits you build (name, parts, wires, settings, Arduino code, creation/modification time)</td>
-<td>To save them and continue where you left off</td>
+<td>Circuits you build (name, parts, wires, settings, Arduino code, created/modified time)</td>
+<td>Saving, continuing where you left off</td>
 <td>Until you delete them or uninstall the app</td>
 </tr>
 <tr>
 <td>Deleted circuits ("Deleted")</td>
-<td>To bring back something deleted by mistake</td>
+<td>Restoring something deleted by mistake</td>
 <td>30 days, then deleted automatically</td>
 </tr>
 <tr>
-<td>Settings, last opened circuit, session key</td>
-<td>To take you back to where you were and to your account when you open the app</td>
+<td>Settings, last opened circuit, session token</td>
+<td>Taking you back to where you were and to your account when you open the app</td>
 <td>Until you uninstall the app</td>
 </tr>
 <tr>
-<td>Error log (the last 40 app errors: error text, app version, device model, Android version; no circuits, names or IDs)</td>
-<td>So that, if you run into a problem, you can send it to us yourself with Settings → "Copy error log". It is never sent anywhere automatically.</td>
+<td>Error log (last 40 app errors: error text, app version, device model, Android version; no circuit, name or ID)</td>
+<td>So that you can send it to us yourself via Settings → "Copy error log" if you have a problem. From 0.67.1, errors are also sent to Unity as anonymous error reports (see the table below).</td>
 <td>At most 40 entries; deleted with Settings → Clear or when you uninstall the app</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Sent to Unity</strong> (when you're online):</p>
+<p><strong>Sent to Unity</strong> (when online):</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -90,91 +91,123 @@ li { margin:0.3em 0; }
 <tr>
 <td>Player ID (a random code, e.g. WrWElt…)</td>
 <td>Always (also as a guest)</td>
-<td>To recognize you and tie your circuits to you</td>
+<td>Recognising you, linking your circuits to you</td>
 <td>Until you delete your account</td>
 </tr>
 <tr>
 <td>Nickname</td>
 <td>Always</td>
-<td>To show your name in the app</td>
+<td>Showing your name in the app</td>
 <td>Until you delete your account</td>
 </tr>
 <tr>
 <td>IP address</td>
 <td>Every time the app connects to Unity</td>
-<td>To make the connection and prevent abuse (required by Unity's service)</td>
+<td>Making the connection, preventing abuse (required by Unity's service)</td>
 <td>According to Unity's rules</td>
 </tr>
 <tr>
-<td>Linked account (a Unity account via Google, Apple or email)</td>
+<td>Linked account (Unity account via Google, Apple or email)</td>
 <td>Only if you link your account</td>
-<td>So you can sign in with the same account on another device</td>
+<td>Letting you sign in with the same account on another device</td>
 <td>Until you delete your account</td>
 </tr>
 <tr>
-<td>Your circuits (the content in the device table above, compressed)</td>
+<td>Your circuits (the contents in the device table above, compressed)</td>
 <td>Only if your account is linked</td>
-<td>Backup and opening them on another device</td>
+<td>Backup and opening on another device</td>
 <td>Until you delete the circuit or your account</td>
+</tr>
+<tr>
+<td>Error reports (error text, the line of code where it happened, app version, device model, Android version, a random installation ID; no circuit, nickname, name or location)</td>
+<td>When an error or crash happens in the app (0.67.1 and later)</td>
+<td>Finding and fixing bugs (Unity Diagnostics)</td>
+<td>7–90 days depending on Unity's plan</td>
+</tr>
+<tr>
+<td>Progress and settings (stars, XP, badges, completed lessons, profile name and colour, language and app settings)</td>
+<td>Only if your account is linked (0.73 and later)</td>
+<td>Continuing where you left off on another device</td>
+<td>Until you delete your account</td>
+</tr>
+<tr>
+<td>Google Play Games player ID (a code issued by Google; not your name or email)</td>
+<td>Only if you sign in with or link Play Games (Android, 0.73 and later)</td>
+<td>Getting back into the same account even after reinstalling the app</td>
+<td>Until you delete your account or remove the link</td>
+</tr>
+<tr>
+<td>Friend list, friend requests and people you blocked (Unity Friends)</td>
+<td>Only if you use Friends (0.73 and later)</td>
+<td>Letting you send and receive circuits with your friends</td>
+<td>Until you remove the friend or delete your account</td>
+</tr>
+<tr>
+<td>Circuits you send to a friend (circuit file, its name, the recipient's player ID; at most 8 circuits)</td>
+<td>Only if you send a circuit to a friend (0.73 and later)</td>
+<td>Letting your friend receive the circuit even while offline</td>
+<td>The oldest is dropped as you send new ones; all are deleted when you delete your account</td>
 </tr>
 </tbody>
 </table></div>
-<p>Signing in with Google, Apple or email is handled by Unity's own page. <strong>We never see your password.</strong> Which information is used for sign-in is governed by the privacy rules of that service (Google, Apple, Unity).</p>
-<p>With a guest account no circuits are uploaded to the cloud; Unity only holds your player ID and nickname.</p>
-<p>Without internet the app works fully; no data goes anywhere in the meantime. When you're back online, the circuits of a linked account are synced.</p>
-<p><strong>Don't put personal information (real name, school, phone, address) in circuit names or Arduino code.</strong> If your account is linked, these are backed up to the cloud too; if you share a circuit, the other person sees them as well.</p>
+<p>Sign-in with Google, Apple or email is done on Unity's own page, and sign-in with Google Play Games on Google's own screen. <strong>We never see your password.</strong> The privacy rules of that service (Google, Apple, Unity) decide what information is used for signing in.</p>
+<p>A guest account does not back up your circuits or progress to the cloud; Unity holds your player ID, nickname and, if you used Friends, your friend list and the circuits you sent to friends.</p>
+<p>Without internet the app works fully; no data goes anywhere during that time. When the connection returns, a linked account's circuits are synchronised.</p>
+<p><strong>Do not write personal information (real name, school, phone, address) into circuit names or Arduino code.</strong> If your account is linked, these are backed up to the cloud too; if you share a circuit, the other person sees them.</p>
 <h2>4. Who can see this information?</h2>
 <ul>
-<li><strong>You:</strong> you see everything in the app (Account page, My circuits).</li>
-<li><strong>Unity:</strong> the provider operating the service on our behalf; it processes the data on our instructions and under its own data processing agreement.</li>
-<li><strong>Us (the developer):</strong> through Unity's dashboard we can technically see your nickname, player ID, whether your account is linked and (if it is) your circuits in the cloud. We only look at these for your support request, for debugging or to prevent abuse.</li>
-<li><strong>Nobody else:</strong> we don't sell your data or share it with advertisers. We don't give it to third parties except where required by law (e.g. a court order).</li>
+<li><strong>You:</strong> you see everything in the app (Settings, My circuits, Friends).</li>
+<li><strong>Your friends:</strong> see your nickname and receive only the circuits you send them. To add you, they need to know your nickname (with the # and digits).</li>
+<li><strong>Unity:</strong> the provider running the service on our behalf; it processes data on our instructions and under its own data processing agreement.</li>
+<li><strong>Us (the developer):</strong> in Unity's admin dashboard we can technically see your nickname, player ID, whether your account is linked and (if linked) your circuits in the cloud. We only look at these for your support request, debugging or preventing abuse.</li>
+<li><strong>Nobody else:</strong> we do not sell your data or share it with advertisers. We do not give it to third parties except where the law requires it (e.g. a court order).</li>
 </ul>
 <h2>5. Transfer abroad</h2>
-<p>Unity Technologies' servers are outside Türkiye; your account and cloud data are processed abroad. Unity processes this data under its own data processing agreement, only to provide the service; the current list of its sub-processors and processing locations is published on Unity's website. If you don't want this transfer, you can use the app without linking an account and offline; if you have linked one, you can delete everything with Account → Delete my account.</p>
+<p>Unity Technologies' servers are outside Türkiye; your account and cloud data are processed abroad. Unity processes this data under its own data processing agreement, only to provide the service; the current list of its sub-processors and processing locations is published on Unity's website. If you do not want this transfer, you can use the app without linking an account and offline; if you have linked one, you can delete everything with Settings → Delete my account.</p>
 <h2>6. When you share a circuit</h2>
-<p>With My circuits → Share you can copy a circuit to the clipboard or save it as a file (.devrelab). Only you start this; you choose who to send it to and how (WhatsApp, email, USB stick...). The privacy rules of the app you send it with apply.</p>
-<p>A shared file contains the circuit's name, content, Arduino code and times. It does not contain your nickname, player ID, email or device information.</p>
-<p><strong>Sharing as a message.</strong> "Send as a message" or "Copy to clipboard" turns your circuit into a short code under a readable message. The message shows the name you typed in your profile (or "A friend" if you didn't) and the circuit's name; the code contains the same information as the file above. You choose who to send it to; DevreLab never sends it to any server.</p>
-<p><strong>Clipboard.</strong> When DevreLab opens or comes to the front, it checks whether the clipboard holds a DevreLab code and, if so, asks whether to add it. The clipboard is read only on your device; its content is never sent anywhere or stored (only the code's 8-character ID is kept on the device so the same code isn't offered twice). Android 12 and later show this read with a short notice on screen.</p>
+<p>With My circuits → Share you can copy a circuit to the clipboard or save it as a file (.devrelab). Only you start this; you choose to whom and how (WhatsApp, email, USB stick...) to send it. The privacy rules of the app you send it with apply.</p>
+<p>A shared file contains the circuit's name, contents, Arduino code and timestamps. It does not contain your nickname, player ID, email or device information.</p>
+<p><strong>Sharing as a message.</strong> "Send as message" or "Copy to clipboard" turns your circuit into a short code and puts it under a readable message. The message shows the name you wrote in your profile ("A friend" if you did not write one) and the circuit's name; the code contains the same information as the file above. You choose who receives the message; DevreLab does not send it to any server.</p>
+<p><strong>Clipboard.</strong> When DevreLab opens or comes to the front, it checks whether the clipboard holds a DevreLab code; if so, it asks whether to add it. The clipboard is read only on your device; its content is not sent anywhere and not stored (only the code's 8-character ID is kept on the device so the same code is not offered twice). Android 12 and later show this read with a short notice on screen.</p>
+<p><strong>Sending to a friend.</strong> With My circuits → ⋯ → Send to a friend you send a circuit to someone on your Friends list. The circuit is written to a small "outbox" in your Unity cloud record (at most 8 circuits) and your friend gets a short notification; when your friend opens the app they see what was sent to them and can add it. Your friend gets a copy; your own circuit does not change. Technically, the outbox sits in a "publicly readable" area: someone signed in to DevreLab who knows your player ID could read it. So share your player ID only with people you trust, and do not put personal information in the circuits you send. Your outbox is deleted when you delete your account.</p>
 <h2>7. Children and teenagers</h2>
-<p>Most people using DevreLab are students under 18. That's why:</p>
+<p>Most DevreLab users are students under 18. That is why:</p>
 <ul>
-<li>We don't ask for a real name, school, phone or location; the app works fully without linking an account and offline.</li>
-<li>There is no messaging with other users, no public content and no advertising in the app.</li>
-<li><strong>DevreLab is designed for ages 13 and up.</strong> If you are under 13, use the app with your parent's or guardian's permission and together with them; linking an account is optional.</li>
+<li>We do not ask for real names, schools, phone numbers or location; the app works fully without linking an account and offline.</li>
+<li>There is no chat, public content or advertising in the app. In Friends, circuits go only between people who added each other by nickname; an unwanted person can be stopped with Decline or Block.</li>
+<li><strong>DevreLab is designed for ages 13 and up.</strong> If you are under 13, use the app with your parent's permission and together with them; linking an account is optional.</li>
 </ul>
-<p>If you are a parent or guardian and have a concern, write to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a>; we will delete your child's account and cloud data.</p>
+<p>If you are a parent and have a concern, you can write to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a>; we will delete your child's account and cloud data.</p>
 <h2 id="delete-account">8. Deleting your account and data</h2>
 <ul>
-<li><strong>From inside the app:</strong> Account → Delete my account. Your account and all your circuit backups in the cloud are permanently deleted. The circuits on your device are not deleted; you can delete them from My circuits or by uninstalling the app.</li>
+<li><strong>Inside the app:</strong> Settings → Delete my account. Your account, all circuit backups in the cloud, your progress backup and the circuits you sent to friends are permanently deleted. Circuits on your device are not deleted; you can delete them in My circuits or by uninstalling the app.</li>
 <li><strong>A single circuit:</strong> My circuits → Delete. If your account is linked, the circuit is deleted from the cloud too.</li>
-<li><strong>If you no longer have the app</strong> (e.g. you lost your phone or uninstalled the app): write to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a> with the subject "Delete my account". If you give the email of your linked account or your player ID (Account → Copy ID), we will delete your account and cloud data within 30 days at the latest.</li>
-<li><strong>Guest accounts that were never linked:</strong> if you uninstall the app, the guest account can't be signed into again; it only holds a player ID and a nickname, no circuits. If you want it deleted, press Account → Delete my account before uninstalling, or write to us with your player ID.</li>
+<li><strong>If you no longer have the app</strong> (e.g. you lost your phone or uninstalled the app): write to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a> with the subject "Delete my account". If you include your linked account's email or your player ID (Settings → Copy ID), we will delete your account and cloud data within 30 days at the latest.</li>
+<li><strong>Guest accounts that were never linked:</strong> after you uninstall the app, the guest account can no longer be used; it holds the player ID, nickname and (if you used it) your friend list and the circuits you sent; it holds no circuit backup. If you want it deleted, tap Settings → Delete my account before uninstalling, or write to us with your player ID.</li>
 </ul>
 <h2>9. Security and limits of liability</h2>
 <ul>
-<li><strong>What we do:</strong> your information goes to Unity over an encrypted connection (HTTPS) and is stored with Unity's security measures. We deliberately collect little data: we don't keep passwords, ID numbers, phone numbers, location or payment information. What could be exposed in a possible leak is your nickname, your player ID and your circuits.</li>
-<li><strong>No internet service is one hundred percent secure.</strong> We take reasonable security measures; however, to the extent permitted by law, we cannot be held responsible for events outside our control (failures of or attacks on the systems of third parties such as Unity, Google or Apple, viruses on your device, your phone or account falling into someone else's hands).</li>
-<li><strong>DevreLab is free and provided "as is".</strong> We can't guarantee that your circuits will never be lost or that the service will run without interruption. Also keep your important circuits as files with My circuits → Share. To the extent permitted by law, we accept no liability for lost circuits, interruptions or indirect damages.</li>
-<li><strong>What you write yourself:</strong> you are responsible for the information you write in circuit names and Arduino code; that's why we ask you not to put personal information there.</li>
-<li><strong>If a breach happens:</strong> if we learn of a security breach involving your data, we will notify the Personal Data Protection Board (KVKK Board) and the affected users as soon as possible, as required by law (Article 12 of KVKK).</li>
-<li>This section does not remove rights you cannot waive by law (in particular your KVKK rights below).</li>
+<li><strong>What we do:</strong> your information goes to Unity over an encrypted connection (HTTPS) and is stored under Unity's security measures. We deliberately collect little data: we keep no passwords, ID numbers, phone numbers, location or payment information. What could be exposed in a breach is your nickname, player ID, friend list, progress and circuits.</li>
+<li><strong>No internet service is 100% secure.</strong> We take reasonable security measures, but to the extent permitted by law we cannot be held responsible for events outside our control (outages or attacks on third-party systems such as Unity, Google or Apple, viruses on your device, your phone or account falling into someone else's hands).</li>
+<li><strong>DevreLab is free and provided "as is".</strong> We cannot guarantee that your circuits will never be lost or that the service will run without interruption. Also keep your important circuits as files with My circuits → Share. To the extent permitted by law we accept no liability for lost circuits, interruptions or indirect damage.</li>
+<li><strong>What you write:</strong> you are responsible for what you write into circuit names and Arduino code; that is why we ask you not to put personal information there.</li>
+<li><strong>If a breach happens:</strong> if we learn of a security breach involving your data, we will notify the Personal Data Protection Board (KVKK) and affected users as soon as possible, as required by law (KVKK Article 12).</li>
+<li>This section does not remove rights you cannot waive by law (in particular the KVKK rights below).</li>
 </ul>
 <h2>10. Your rights</h2>
-<p>Under Article 11 of the Turkish Personal Data Protection Law No. 6698 (KVKK) you can ask:</p>
+<p>Under Article 11 of the Turkish Personal Data Protection Law (KVKK) you can ask:</p>
 <ul>
-<li>To learn whether personal data about you is processed and, if so, to request information about it</li>
-<li>To learn the purpose of the processing and whether it is used for that purpose</li>
-<li>To learn to whom it is transferred, in Türkiye or abroad</li>
+<li>To learn whether personal data about you is processed, and to request information if it is</li>
+<li>To learn the purpose of processing and whether it is used for that purpose</li>
+<li>To learn to whom it has been transferred in Türkiye or abroad</li>
 <li>To have it corrected if it is incomplete or wrong</li>
-<li>To have it deleted or destroyed, and to have corrections and deletions notified to those it was transferred to</li>
-<li>To object to a result against you that comes solely from analysis by automated systems</li>
-<li>To have damages compensated if you suffered harm from unlawful processing</li>
+<li>To have it deleted or destroyed, and to have correction and deletion notified to those it was transferred to</li>
+<li>To object to a result against you that comes only from automated analysis</li>
+<li>To have damage compensated if you suffered harm from unlawful processing</li>
 </ul>
-<p>You can send your request in writing to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a>; we will answer within 30 days at the latest. If you are not satisfied with the answer, you can file a complaint with the Personal Data Protection Board.</p>
+<p>You can send your request in writing to <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a>; we reply within 30 days at the latest. If you are not satisfied with the reply, you can complain to the Personal Data Protection Board.</p>
 <h2>11. Changes</h2>
-<p>When a feature that collects or sends data is added to the app, this policy is updated and the new text is shown in the app before that feature is turned on. Earlier versions are kept below.</p>
+<p>When a new feature that collects or sends data is added to the app, this policy is updated and the new text is shown in the app before that feature is turned on. Earlier versions are kept below.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -185,29 +218,39 @@ li { margin:0.3em 0; }
 </thead>
 <tbody>
 <tr>
-<td>1 (draft)</td>
-<td>12 October 2026</td>
-<td>First text: data only on the device, no server.</td>
+<td>7</td>
+<td>4 December 2026</td>
+<td>Added sign-in with Google Play Games, cloud backup of progress and settings, and Friends (adding friends and sending circuits); account actions now live in Settings (0.73).</td>
 </tr>
 <tr>
-<td>2 (draft)</td>
-<td>19 October 2026</td>
-<td>Guest account and nickname, optional account linking, cloud backup (Unity), IP address, transfer abroad, ways to delete the account.</td>
-</tr>
-<tr>
-<td>3 (draft)</td>
-<td>20 October 2026</td>
-<td>Data controller (Erol Çalık), contact address, target age 13+, how to delete a guest account, explanation of the transfer abroad.</td>
-</tr>
-<tr>
-<td>4</td>
-<td>21 October 2026</td>
-<td>Security and limits of liability section added.</td>
+<td>6</td>
+<td>27 October 2026</td>
+<td>Anonymous error reports sent to Unity Diagnostics (0.67.1); in 0.72 the sections on sharing as a message and the clipboard were added.</td>
 </tr>
 <tr>
 <td>5</td>
 <td>21 October 2026</td>
-<td>Error log kept on the device added (sent only if the user chooses to). English translation published.</td>
+<td>Added the error log kept on the device (sent only if the user chooses).</td>
+</tr>
+<tr>
+<td>4</td>
+<td>21 October 2026</td>
+<td>Added the section on security and limits of liability.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>20 October 2026</td>
+<td>Data controller (Erol Çalık), contact address, target age 13+, how guest accounts are deleted, transfer abroad explained.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>19 October 2026</td>
+<td>Guest account and nickname, optional account linking, cloud backup (Unity), IP address, transfer abroad, ways to delete the account.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>12 October 2026</td>
+<td>First text: data only on the device, no server.</td>
 </tr>
 </tbody>
 </table></div>

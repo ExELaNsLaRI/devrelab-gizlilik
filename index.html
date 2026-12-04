@@ -25,7 +25,7 @@ li { margin:0.3em 0; }
 <main>
 <p lang="en"><a href="en.html">English version</a> · <a href="#hesap-silme">Hesabımı silmek istiyorum</a></p>
 <h1>DevreLab Gizlilik Politikası</h1>
-<p><em>Son güncelleme: 21 Ekim 2026 · Sürüm 5</em></p>
+<p><em>Son güncelleme: 4 Aralık 2026 · Sürüm 7</em></p>
 <h2>1. Biz kimiz, bu metin neyi kapsıyor</h2>
 <p>DevreLab, elektronik devreleri ve Arduino'yu bilgisayarda ya da telefonda güvenle denemen için yapılmış bir devre simülatörüdür.</p>
 <ul>
@@ -37,10 +37,11 @@ li { margin:0.3em 0; }
 <h2>2. Kısaca</h2>
 <ul>
 <li><strong>Gerçek adını, e-postanı, telefonunu, okulunu istemiyoruz.</strong> Uygulama ilk açılışta senin için kendiliğinden bir misafir hesap açar ve rastgele bir takma ad verir (ör. Mucit#4821). Adı istersen değiştirebilirsin.</li>
-<li><strong>Hesabını bağlamak isteğe bağlıdır.</strong> Bağlarsan devrelerin buluta yedeklenir ve aynı hesapla girdiğin başka cihazda da açılır. Bağlamazsan devrelerin sadece cihazında kalır.</li>
+<li><strong>Hesabını bağlamak isteğe bağlıdır.</strong> Bağlarsan (Unity hesabı ya da Android'de Google Play Games) devrelerin, ilerlemen ve ayarların buluta yedeklenir ve aynı hesapla girdiğin başka cihazda da açılır. Bağlamazsan devrelerin sadece cihazında kalır.</li>
 <li><strong>Reklam yok, kullanım istatistiği (analitik) yok, konum yok, kişiye özel takip yok.</strong> Verilerini satmayız, reklam için kullanmayız.</li>
-<li>Hesap ve bulut hizmetini bizim adımıza <strong>Unity</strong> sağlar (Unity Authentication ve Unity Cloud Save).</li>
-<li>Hesabını ve buluttaki her şeyi uygulamanın içinden tek dokunuşla silebilirsin (Hesap → Hesabımı sil).</li>
+<li><strong>Uygulamada bir hata olursa isimsiz bir hata raporu Unity'ye gider</strong> (0.67.1 ve sonrası). İçinde devren, adın ya da konumun yoktur; sadece hatanın ne olduğu ve hangi cihazda olduğu.</li>
+<li>Hesap ve bulut hizmetini bizim adımıza <strong>Unity</strong> sağlar (Unity Authentication, Unity Cloud Save ve Unity Friends). Arkadaşlar özelliğinde sohbet yoktur; arkadaşlar arasında sadece devre gidip gelir.</li>
+<li>Hesabını ve buluttaki her şeyi uygulamanın içinden tek dokunuşla silebilirsin (Ayarlar → Hesabımı sil).</li>
 </ul>
 <h2>3. Hangi bilgiler, nerede, ne kadar süre?</h2>
 <p><strong>Cihazında kalanlar</strong> (biz göremeyiz):</p>
@@ -70,7 +71,7 @@ li { margin:0.3em 0; }
 </tr>
 <tr>
 <td>Hata günlüğü (son 40 uygulama hatası: hata metni, uygulama sürümü, cihaz modeli, Android sürümü; devre, ad ya da kimlik yok)</td>
-<td>Bir sorun yaşadığında Ayarlar → "Hata günlüğünü kopyala" ile kendin bize gönderebilmen için. Kendiliğinden hiçbir yere gönderilmez.</td>
+<td>Bir sorun yaşadığında Ayarlar → "Hata günlüğünü kopyala" ile kendin bize gönderebilmen için. 0.67.1 ve sonrasında hatalar ayrıca isimsiz hata raporu olarak Unity'ye de gider (aşağıdaki tabloya bak).</td>
 <td>En çok 40 kayıt; Ayarlar → Temizle ile ya da uygulamayı kaldırınca silinir</td>
 </tr>
 </tbody>
@@ -116,44 +117,76 @@ li { margin:0.3em 0; }
 <td>Yedek ve başka cihazda açmak</td>
 <td>Devreyi ya da hesabını silene kadar</td>
 </tr>
+<tr>
+<td>Hata raporları (hata metni, kodun hangi satırında olduğu, uygulama sürümü, cihaz modeli, Android sürümü, rastgele bir kurulum kimliği; devre, takma ad, ad ya da konum yok)</td>
+<td>Uygulamada bir hata ya da çökme olunca (0.67.1 ve sonrası)</td>
+<td>Hataları bulup düzeltmek (Unity Diagnostics)</td>
+<td>Unity'nin planına göre 7–90 gün</td>
+</tr>
+<tr>
+<td>İlerleme ve ayarlar (yıldız, XP, rozet, bitirilen dersler, profil adı ve rengi, dil ve uygulama ayarları)</td>
+<td>Sadece hesabın bağlıysa (0.73 ve sonrası)</td>
+<td>Başka cihazda kaldığın yerden devam etmek</td>
+<td>Hesabını silene kadar</td>
+</tr>
+<tr>
+<td>Google Play Games oyuncu kimliği (Google'ın verdiği bir kod; adın ya da e-postan değil)</td>
+<td>Sadece Play Games ile girer ya da bağlarsan (Android, 0.73 ve sonrası)</td>
+<td>Uygulamayı yeniden kursan da aynı hesaba girebilmen</td>
+<td>Hesabını silene ya da bağlantıyı kaldırana kadar</td>
+</tr>
+<tr>
+<td>Arkadaş listesi, arkadaşlık istekleri ve engellediklerin (Unity Friends)</td>
+<td>Sadece Arkadaşlar'ı kullanırsan (0.73 ve sonrası)</td>
+<td>Arkadaşlarınla devre gönderip alabilmen</td>
+<td>Arkadaşı çıkarana ya da hesabını silene kadar</td>
+</tr>
+<tr>
+<td>Arkadaşa gönderdiğin devreler (devre dosyası, adı, alıcının oyuncu kimliği; en çok 8 devre)</td>
+<td>Sadece bir arkadaşına devre gönderirsen (0.73 ve sonrası)</td>
+<td>Arkadaşın çevrimdışıyken de devreyi alabilmesi</td>
+<td>Yeni gönderdikçe en eskisi atılır; hesabını silince hepsi silinir</td>
+</tr>
 </tbody>
 </table></div>
-<p>Google, Apple ya da e-posta ile girişi Unity'nin kendi sayfası yapar. <strong>Şifreni biz hiçbir zaman görmeyiz.</strong> Giriş için hangi bilgilerin kullanıldığını o hizmetin (Google, Apple, Unity) gizlilik kuralları belirler.</p>
-<p>Misafir hesapta buluta devre yüklenmez; Unity'de sadece oyuncu kimliğin ve takma adın bulunur.</p>
+<p>Google, Apple ya da e-posta ile girişi Unity'nin kendi sayfası, Google Play Games ile girişi Google'ın kendi ekranı yapar. <strong>Şifreni biz hiçbir zaman görmeyiz.</strong> Giriş için hangi bilgilerin kullanıldığını o hizmetin (Google, Apple, Unity) gizlilik kuralları belirler.</p>
+<p>Misafir hesapta devrelerin ve ilerlemen buluta yedeklenmez; Unity'de oyuncu kimliğin, takma adın ve Arkadaşlar'ı kullandıysan arkadaş listen ile arkadaşlarına gönderdiğin devreler bulunur.</p>
 <p>İnternet yoksa uygulama tam çalışır; o sırada hiçbir yere veri gitmez. İnternet gelince bağlı hesabın devreleri eşitlenir.</p>
 <p><strong>Devre adına ve Arduino koduna kişisel bilgi (gerçek ad, okul, telefon, adres) yazma.</strong> Hesabın bağlıysa bunlar da buluta yedeklenir; devreni paylaşırsan karşı taraf da görür.</p>
 <h2>4. Bu bilgileri kim görebilir?</h2>
 <ul>
-<li><strong>Sen:</strong> uygulamada her şeyi görürsün (Hesap sayfası, Devrelerim).</li>
+<li><strong>Sen:</strong> uygulamada her şeyi görürsün (Ayarlar, Devrelerim, Arkadaşlar).</li>
+<li><strong>Arkadaşların:</strong> takma adını görür ve sadece onlara gönderdiğin devreleri alır. Seni ekleyebilmeleri için takma adını (# ve rakamlarıyla) bilmeleri gerekir.</li>
 <li><strong>Unity:</strong> hizmeti bizim adımıza işleten sağlayıcıdır; verileri bizim talimatımızla ve kendi veri işleme sözleşmesine göre işler.</li>
 <li><strong>Biz (geliştirici):</strong> Unity'nin yönetim panelinden takma adını, oyuncu kimliğini, hesabının bağlı olup olmadığını ve (bağlıysa) buluttaki devrelerini teknik olarak görebiliriz. Bunlara yalnızca senin destek isteğin, hata ayıklama ya da kötüye kullanımı önlemek için bakarız.</li>
 <li><strong>Başka kimse:</strong> verilerini satmayız, reklamcılarla paylaşmayız. Kanunen zorunlu olduğu durumlar (ör. mahkeme kararı) dışında üçüncü kişilere vermeyiz.</li>
 </ul>
 <h2>5. Yurt dışına aktarım</h2>
-<p>Unity Technologies'in sunucuları Türkiye dışındadır; hesap ve bulut verilerin yurt dışında işlenir. Unity bu verileri kendi veri işleme sözleşmesine göre, yalnızca hizmeti sunmak için işler; alt işleyenlerinin ve işleme yerlerinin güncel listesi Unity'nin internet sitesinde yayımlanır. Bu aktarımı istemezsen hesabını bağlamadan ve internetsiz kullanabilirsin; bağladıysan Hesap → Hesabımı sil ile her şeyi silebilirsin.</p>
+<p>Unity Technologies'in sunucuları Türkiye dışındadır; hesap ve bulut verilerin yurt dışında işlenir. Unity bu verileri kendi veri işleme sözleşmesine göre, yalnızca hizmeti sunmak için işler; alt işleyenlerinin ve işleme yerlerinin güncel listesi Unity'nin internet sitesinde yayımlanır. Bu aktarımı istemezsen hesabını bağlamadan ve internetsiz kullanabilirsin; bağladıysan Ayarlar → Hesabımı sil ile her şeyi silebilirsin.</p>
 <h2>6. Devreni paylaştığında</h2>
 <p>Devrelerim → Paylaş ile devreni panoya kopyalayabilir ya da dosya (.devrelab) olarak kaydedebilirsin. Bunu sadece sen başlatırsın; kime, hangi yolla (WhatsApp, e-posta, USB bellek...) göndereceğini sen seçersin. Gönderdiğin uygulamanın kendi gizlilik kuralları geçerlidir.</p>
 <p>Paylaşılan dosyada devrenin adı, içeriği, Arduino kodu ve zamanları bulunur. Takma adın, oyuncu kimliğin, e-postan ya da cihaz bilgin bulunmaz.</p>
 <p><strong>Mesaj olarak paylaşım.</strong> "Mesaj olarak gönder" ya da "Panoya kopyala" devreni kısa bir kod hâline getirir ve okunaklı bir mesajın altına koyar. Mesajda profilde yazdığın ad (yazmadıysan "Bir arkadaşın") ve devrenin adı görünür; kodun içinde yukarıdaki dosyayla aynı bilgiler vardır. Mesajı kime göndereceğini sen seçersin; DevreLab onu hiçbir sunucuya göndermez.</p>
 <p><strong>Pano.</strong> DevreLab açıldığında ya da öne geldiğinde panoda bir DevreLab kodu olup olmadığına bakar; varsa sana "eklensin mi" diye sorar. Pano sadece senin cihazında okunur, içeriği hiçbir yere gönderilmez ve saklanmaz (aynı kodu iki kez sormamak için yalnızca kodun 8 karakterlik kimliği cihazda tutulur). Android 12 ve sonrası bu okumayı ekranda kısa bir uyarıyla gösterir.</p>
+<p><strong>Arkadaşa gönderme.</strong> Devrelerim → ⋯ → Arkadaşa gönder ile bir devreyi Arkadaşlar listendeki birine gönderirsin. Devre, senin Unity bulut kaydındaki küçük bir "giden kutusu"na yazılır (en çok 8 devre) ve arkadaşına kısa bir bildirim gider; arkadaşın uygulamayı açınca kendine gelenleri görür ve isterse ekler. Arkadaşın devrenin kopyasını alır; senin devren değişmez. Giden kutusu teknik olarak "herkese açık okunur" bir alanda durur: DevreLab'a giriş yapmış ve senin oyuncu kimliğini bilen biri okuyabilir. Bu yüzden oyuncu kimliğini sadece güvendiğin kişilerle paylaş ve gönderdiğin devrelere kişisel bilgi yazma. Hesabını silince giden kutun da silinir.</p>
 <h2>7. Çocuklar ve gençler</h2>
 <p>DevreLab'ı çoğu 18 yaşın altında olan öğrenciler kullanıyor. Bu yüzden:</p>
 <ul>
 <li>Gerçek ad, okul, telefon, konum istemiyoruz; uygulama hesap bağlamadan ve internetsiz tam çalışır.</li>
-<li>Uygulamada başka kullanıcılarla mesajlaşma, herkese açık içerik ya da reklam yoktur.</li>
+<li>Uygulamada sohbet, herkese açık içerik ya da reklam yoktur. Arkadaşlar özelliğinde sadece birbirini takma adıyla ekleyen kişiler arasında devre gidip gelir; istenmeyen biri Reddet ya da Engelle ile durdurulur.</li>
 <li><strong>DevreLab 13 yaş ve üzeri için tasarlandı.</strong> 13 yaşından küçüksen uygulamayı velinin izniyle ve onunla birlikte kullan; hesap bağlamak isteğe bağlıdır.</li>
 </ul>
 <p>Veliysen ve bir sorunun varsa <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a> adresine yazabilirsin; çocuğunun hesabını ve bulut verilerini sileriz.</p>
 <h2 id="hesap-silme">8. Hesabını ve verilerini silme</h2>
 <ul>
-<li><strong>Uygulamanın içinden:</strong> Hesap → Hesabımı sil. Hesabın ve buluttaki bütün devre yedeklerin kalıcı olarak silinir. Cihazındaki devrelerin silinmez; istersen onları Devrelerim'den ya da uygulamayı kaldırarak silersin.</li>
+<li><strong>Uygulamanın içinden:</strong> Ayarlar → Hesabımı sil. Hesabın, buluttaki bütün devre yedeklerin, ilerleme yedeğin ve arkadaşlarına gönderdiğin devreler kalıcı olarak silinir. Cihazındaki devrelerin silinmez; istersen onları Devrelerim'den ya da uygulamayı kaldırarak silersin.</li>
 <li><strong>Tek bir devre:</strong> Devrelerim → Sil. Hesabın bağlıysa devre buluttan da silinir.</li>
-<li><strong>Uygulama elinde değilse</strong> (ör. telefonu kaybettin, uygulamayı kaldırdın): <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a> adresine "Hesabımı silin" konusuyla yaz. Bağlı hesabının e-postasını ya da oyuncu kimliğini (Hesap → Kimliği kopyala) belirtirsen hesabını ve bulut verilerini en geç 30 gün içinde sileriz.</li>
-<li><strong>Bağlanmamış misafir hesaplar:</strong> uygulamayı kaldırırsan misafir hesabına bir daha girilemez; bu hesapta sadece oyuncu kimliği ve takma ad bulunur, devre bulunmaz. Silinmesini istersen kaldırmadan önce Hesap → Hesabımı sil'e bas ya da oyuncu kimliğinle bize yaz.</li>
+<li><strong>Uygulama elinde değilse</strong> (ör. telefonu kaybettin, uygulamayı kaldırdın): <a href="mailto:calik.xperia@gmail.com">calik.xperia@gmail.com</a> adresine "Hesabımı silin" konusuyla yaz. Bağlı hesabının e-postasını ya da oyuncu kimliğini (Ayarlar → Kimliği kopyala) belirtirsen hesabını ve bulut verilerini en geç 30 gün içinde sileriz.</li>
+<li><strong>Bağlanmamış misafir hesaplar:</strong> uygulamayı kaldırırsan misafir hesabına bir daha girilemez; bu hesapta oyuncu kimliği, takma ad ve (kullandıysan) arkadaş listesi ile gönderdiğin devreler bulunur; devre yedeği bulunmaz. Silinmesini istersen kaldırmadan önce Ayarlar → Hesabımı sil'e bas ya da oyuncu kimliğinle bize yaz.</li>
 </ul>
 <h2>9. Güvenlik ve sorumluluğun sınırları</h2>
 <ul>
-<li><strong>Ne yapıyoruz:</strong> Bilgilerin Unity'ye şifreli bağlantıyla (HTTPS) gider ve Unity'nin güvenlik önlemleriyle saklanır. Bilerek az veri topluyoruz: şifre, kimlik numarası, telefon, konum ya da ödeme bilgisi tutmuyoruz. Olası bir sızıntıda açığa çıkabilecek olan takma adın, oyuncu kimliğin ve devrelerindir.</li>
+<li><strong>Ne yapıyoruz:</strong> Bilgilerin Unity'ye şifreli bağlantıyla (HTTPS) gider ve Unity'nin güvenlik önlemleriyle saklanır. Bilerek az veri topluyoruz: şifre, kimlik numarası, telefon, konum ya da ödeme bilgisi tutmuyoruz. Olası bir sızıntıda açığa çıkabilecek olan takma adın, oyuncu kimliğin, arkadaş listen, ilerlemen ve devrelerindir.</li>
 <li><strong>Hiçbir internet hizmeti yüzde yüz güvenli değildir.</strong> Makul güvenlik önlemlerini alırız; ancak bizim kontrolümüz dışındaki olaylardan (Unity, Google, Apple gibi üçüncü tarafların sistemlerindeki arıza ya da saldırılar, senin cihazındaki virüsler, telefonunun ya da hesabının başkasının eline geçmesi) kanunun izin verdiği ölçüde sorumlu tutulamayız.</li>
 <li><strong>DevreLab ücretsizdir ve "olduğu gibi" sunulur.</strong> Devrelerinin hiçbir zaman kaybolmayacağını, hizmetin kesintisiz çalışacağını garanti edemeyiz. Önemli devrelerini Devrelerim → Paylaş ile dosya olarak da sakla. Devre kaybı, kesinti ya da dolaylı zararlardan kanunun izin verdiği ölçüde sorumluluk kabul etmiyoruz.</li>
 <li><strong>Kendi yazdıkların:</strong> Devre adına ve Arduino koduna yazdığın bilgilerden sen sorumlusun; bu yüzden oraya kişisel bilgi yazmamanı istiyoruz.</li>
@@ -184,19 +217,19 @@ li { margin:0.3em 0; }
 </thead>
 <tbody>
 <tr>
-<td>1 (taslak)</td>
-<td>12 Ekim 2026</td>
-<td>İlk metin: veriler yalnızca cihazda, sunucu yok.</td>
+<td>7</td>
+<td>4 Aralık 2026</td>
+<td>Google Play Games ile giriş, ilerleme ve ayarların buluta yedeklenmesi, Arkadaşlar (arkadaş ekleme ve devre gönderme) eklendi; hesap işlemlerinin yeri Ayarlar olarak güncellendi (0.73).</td>
 </tr>
 <tr>
-<td>2 (taslak)</td>
-<td>19 Ekim 2026</td>
-<td>Misafir hesap ve takma ad, isteğe bağlı hesap bağlama, buluta yedek (Unity), IP adresi, yurt dışına aktarım, hesap silme yolları.</td>
+<td>6</td>
+<td>27 Ekim 2026</td>
+<td>İsimsiz hata raporlarının Unity Diagnostics'e gönderilmesi (0.67.1); 0.72'de mesajla paylaşım ve pano açıklamaları eklendi.</td>
 </tr>
 <tr>
-<td>3 (taslak)</td>
-<td>20 Ekim 2026</td>
-<td>Veri sorumlusu (Erol Çalık), iletişim adresi, hedef yaş 13+, misafir hesabın silinme yolu, yurt dışına aktarım açıklaması.</td>
+<td>5</td>
+<td>21 Ekim 2026</td>
+<td>Cihazda tutulan hata günlüğü eklendi (sadece kullanıcı isterse gönderilir).</td>
 </tr>
 <tr>
 <td>4</td>
@@ -204,9 +237,19 @@ li { margin:0.3em 0; }
 <td>Güvenlik ve sorumluluğun sınırları bölümü eklendi.</td>
 </tr>
 <tr>
-<td>5</td>
-<td>21 Ekim 2026</td>
-<td>Cihazda tutulan hata günlüğü eklendi (sadece kullanıcı isterse gönderilir).</td>
+<td>3</td>
+<td>20 Ekim 2026</td>
+<td>Veri sorumlusu (Erol Çalık), iletişim adresi, hedef yaş 13+, misafir hesabın silinme yolu, yurt dışına aktarım açıklaması.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>19 Ekim 2026</td>
+<td>Misafir hesap ve takma ad, isteğe bağlı hesap bağlama, buluta yedek (Unity), IP adresi, yurt dışına aktarım, hesap silme yolları.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>12 Ekim 2026</td>
+<td>İlk metin: veriler yalnızca cihazda, sunucu yok.</td>
 </tr>
 </tbody>
 </table></div>
